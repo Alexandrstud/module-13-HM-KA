@@ -1,0 +1,155 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Library Use Case Diagram" id="-3hEXfDEZ9yAmPoFZCSB">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-64" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="160" y="50" width="610" height="780" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-35" target="PwdhkD4ElMyFTOdMgTeF-41">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="PwdhkD4ElMyFTOdMgTeF-42">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-69" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-35" target="PwdhkD4ElMyFTOdMgTeF-65">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-35" target="PwdhkD4ElMyFTOdMgTeF-43">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-35" value="Читатель" style="shape=umlActor;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="60" y="150" width="60" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-36" target="PwdhkD4ElMyFTOdMgTeF-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-36" target="PwdhkD4ElMyFTOdMgTeF-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-36" target="PwdhkD4ElMyFTOdMgTeF-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-36" target="PwdhkD4ElMyFTOdMgTeF-79">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-36" target="PwdhkD4ElMyFTOdMgTeF-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-36" value="Библиотекарь" style="shape=umlActor;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="50" y="390" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-37" target="PwdhkD4ElMyFTOdMgTeF-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-37" target="PwdhkD4ElMyFTOdMgTeF-94">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="810" />
+              <mxPoint x="288" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-96" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-37" target="PwdhkD4ElMyFTOdMgTeF-93">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-37" target="PwdhkD4ElMyFTOdMgTeF-92">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-37" value="Администратор" style="shape=umlActor;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="510" y="840" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-41" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Регистрация в системе&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="100" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-42" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Просмотр доступных книг&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="170" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=async;endFill=1;dashed=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-43" target="PwdhkD4ElMyFTOdMgTeF-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-43" target="PwdhkD4ElMyFTOdMgTeF-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-75" value="Include" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="PwdhkD4ElMyFTOdMgTeF-74">
+          <mxGeometry x="-0.2923" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-43" value="Бронирование книги" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="340" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-44" target="PwdhkD4ElMyFTOdMgTeF-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-44" target="PwdhkD4ElMyFTOdMgTeF-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-78" value="Include" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="PwdhkD4ElMyFTOdMgTeF-77">
+          <mxGeometry x="-0.7037" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-44" value="Управление книгами&#xa;(добавление/удаление)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="415" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-45" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Учет выданных и возвращенных книг.&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="490" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-46" value="Добавить книгу" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="500" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-47" value="Удалить книгу" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="420" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-65" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Поиск книг по автору, названию, жанру.&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="255" y="250" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-71" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Просмотр истории бронирований.&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="170" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="PwdhkD4ElMyFTOdMgTeF-72" target="PwdhkD4ElMyFTOdMgTeF-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="130" />
+              <mxPoint x="720" y="390" />
+              <mxPoint x="430" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-99" value="Extend" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="PwdhkD4ElMyFTOdMgTeF-98">
+          <mxGeometry x="-0.4185" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-72" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Отмена бронирования&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="100" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-79" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Управление каталогом&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="254" y="650" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-80" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Просмотр списка активных бронирований&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="254" y="570" width="176" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-92" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Управление филиалами&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="580" y="720" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-93" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Управление учетными записями&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="720" width="175" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="PwdhkD4ElMyFTOdMgTeF-94" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Просмотр аналитики&lt;/p&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="720" width="175" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

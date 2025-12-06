@@ -1,0 +1,93 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="ns-74WxJu7bc_cHmifLM">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--28" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="890" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--1" target="LaSz_4ZcjP6F2GnSaZf--2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--19" value="выбор билета" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--9">
+          <mxGeometry x="-0.0556" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--1" value="Idle" style="ellipse;shape=doubleEllipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="60" y="30" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--2" target="LaSz_4ZcjP6F2GnSaZf--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--22" value="внесение денег" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--10">
+          <mxGeometry x="-0.0308" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--2" target="LaSz_4ZcjP6F2GnSaZf--4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--24" value="отмена" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--14">
+          <mxGeometry x="-0.1333" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--2" value="WaitingForMoney" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="30" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--3" target="LaSz_4ZcjP6F2GnSaZf--8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--23" value="выдача билета" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--12">
+          <mxGeometry x="-0.563" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--3" target="LaSz_4ZcjP6F2GnSaZf--4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--25" value="отмена" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--17">
+          <mxGeometry x="-0.6286" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--3" value="&lt;code data-start=&quot;256&quot; data-end=&quot;271&quot;&gt;MoneyReceived&lt;/code&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="30" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--4" target="LaSz_4ZcjP6F2GnSaZf--1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--26" value="завершение" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--15">
+          <mxGeometry x="-0.4611" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--4" value="&lt;code data-start=&quot;338&quot; data-end=&quot;359&quot;&gt;TransactionCanceled&lt;/code&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="210" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="LaSz_4ZcjP6F2GnSaZf--8" target="LaSz_4ZcjP6F2GnSaZf--1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="300" />
+              <mxPoint x="90" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--27" value="завершение" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="LaSz_4ZcjP6F2GnSaZf--18">
+          <mxGeometry x="-0.1469" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LaSz_4ZcjP6F2GnSaZf--8" value="&lt;code data-start=&quot;303&quot; data-end=&quot;320&quot;&gt;TicketDispensed&lt;/code&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="210" width="140" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
